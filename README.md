@@ -4,7 +4,7 @@
 **Bahasa:** Python  
 **Lingkungan yang disarankan:** Google Colab untuk pelatihan; VS Code untuk pengembangan dan pengelolaan kode.
 
-[![Buka di Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andreasinovati14-code/Project-DL-Restorasi-Segmentasi/blob/main/notebooks/Colab_Training.ipynb)
+[![Buka di Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andreasinovati14-code/Praktikum_Projek_PCD/blob/main/notebooks/Colab_Training.ipynb)
 
 ## 1. Tujuan
 
