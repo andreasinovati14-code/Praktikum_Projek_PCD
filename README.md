@@ -69,9 +69,9 @@ Jangan mencampur file train, val, dan test. Folder test tidak digunakan untuk pe
 ### Google Colab (disarankan)
 
 1. Buka notebook melalui badge **Buka di Google Colab** di atas atau pilih notebook dari tab GitHub di Colab.
-2. Download dan ekstrak CamVid secara terpisah ke `MyDrive/Project-DL-Restorasi-Segmentasi/dataset/CamVid` di Google Drive. Dataset tidak disertakan di repositori.
+2. Letakkan dataset CamVid di `MyDrive/Project-DL-Restorasi-Segmentasi/dataset/CamVid` di Google Drive. Jika berupa arsip `CamVid_dataset.tar`, sel setup akan mengekstraknya ke runtime Colab. Dataset tidak disertakan di repositori.
 3. Jalankan sel setup pertama. Sel ini memasang Google Drive dan mengambil kode project langsung dari repositori GitHub ke runtime Colab.
-4. Jika CamVid berada di lokasi lain, sesuaikan variabel `DATA_ROOT` pada sel setup. Jalankan sel pemeriksaan dataset sebelum training.
+4. Jika CamVid berada di lokasi lain, sesuaikan variabel `DRIVE_DATA_ROOT` pada sel setup. Jalankan sel pemeriksaan dataset sebelum training.
 
 Checkpoint model dan hasil eksperimen disimpan di `outputs/` dan tidak disertakan di GitHub. Simpan atau unduh hasil yang ingin dipertahankan secara terpisah karena runtime Colab bersifat sementara.
 
